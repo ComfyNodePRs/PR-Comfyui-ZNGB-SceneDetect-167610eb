@@ -1,0 +1,6 @@
+venv/*
+
+__pycache__/*
+nodes/__pycache__/*
+utils/__pycache__/*
+AGENTS.md
